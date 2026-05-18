@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "category": "Appetizers",
+    "name": "Spicy Buffalo Wings",
+    "price": "£8.50",
+    "tags": ["Spicy", "Popular"],
+    "description": "Crispy chicken wings tossed in our signature fiery buffalo sauce, served with blue cheese dip."
+  },
+  {
+    "id": 2,
+    "category": "Appetizers",
+    "name": "Pub Nachos Supreme",
+    "price": "£9.00",
+    "tags": ["Vegetarian", "Shareable"],
+    "description": "Tortilla chips loaded with melted cheese, jalapeños, salsa, guacamole, and sour cream."
+  },
+  {
+    "id": 3,
+    "category": "Mains",
+    "name": "The Chill Burger",
+    "price": "£14.50",
+    "tags": ["Chef's Special"],
+    "description": "Hand-pressed beef patty, smoked bacon, cheddar cheese, caramelized onions, and secret sauce in a brioche bun."
+  },
+  {
+    "id": 4,
+    "category": "Mains",
+    "name": "Beer Battered Fish & Chips",
+    "price": "£13.50",
+    "tags": ["Classic"],
+    "description": "Fresh cod fillet in a crispy gold ale batter, served with chunky chips and mushy peas."
+  },
+  {
+    "id": 5,
+    "category": "Mains",
+    "name": "Veggie Stack",
+    "price": "£12.00",
+    "tags": ["Vegetarian"],
+    "description": "Grilled halloumi, roasted peppers, and mushroom stack on a toasted bun with pesto mayo."
+  },
+  {
+    "id": 6,
+    "category": "Drinks",
+    "name": "Craft Lager (Pint)",
+    "price": "£5.50",
+    "tags": ["Local"],
+    "description": "A crisp, refreshing lager brewed locally."
+  },
+  {
+    "id": 7,
+    "category": "Drinks",
+    "name": "House Red/White (Glass)",
+    "price": "£6.00",
+    "tags": [],
+    "description": "Select from our curated house wines."
+  },
+  {
+    "id": 8,
+    "category": "Takeaway Specials",
+    "name": "Family Feast",
+    "price": "£35.00",
+    "tags": ["Deal"],
+    "description": "2 Burgers, 2 Portions of Wings, Large Fries, and Onion Rings."
+  }
+]

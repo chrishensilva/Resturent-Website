@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-pub-dark: #0f172a;
+  --color-pub-gold: #fbbf24;
+  --color-pub-accent: #d97706;
+  --color-pub-text: #f1f5f9;
+  --color-pub-muted: #94a3b8;
+  --color-pub-secondary: #2d2d2d;
+
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Outfit", sans-serif;
+
+  --image-gradient-radial: radial-gradient(var(--tw-gradient-stops));
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+  }
+
+  body {
+    @apply bg-pub-dark text-pub-text font-sans antialiased overflow-x-hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display tracking-tight text-white;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-pub-gold text-pub-dark font-bold rounded-lg shadow-lg hover:bg-pub-accent transition-all duration-300 transform hover:-translate-y-1 active:scale-95 cursor-pointer;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 border border-pub-gold text-pub-gold font-bold rounded-lg shadow hover:bg-pub-gold hover:text-pub-dark transition-all duration-300 cursor-pointer;
+  }
+
+  .section-padding {
+    @apply py-16 px-4 md:px-12 lg:px-24;
+  }
+
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-xl shadow-xl;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-pub-gold to-orange-400;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-pub-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-pub-gold);
+}
